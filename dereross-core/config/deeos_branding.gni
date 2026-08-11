@@ -1,0 +1,31 @@
+# =============================================================================
+# Dereross Browser — deeos_branding.gni
+# Конфігурація брендингу для системи білду Chromium (GN).
+# =============================================================================
+
+# Назва продукту
+deeos_product_name = "Dereross"
+deeos_short_name   = "DEEOS"
+deeos_company_name = "Dereross Browser Project"
+
+# Версія (major.minor.patch.build)
+deeos_version_major = 0
+deeos_version_minor = 1
+deeos_version_patch = 0
+deeos_version_build = 1
+
+# Домен і сайт
+deeos_homepage_url  = "https://dereross.ua"
+deeos_update_url    = "https://updates.dereross.ua/releases"
+deeos_help_url      = "https://dereross.ua/help"
+
+# Шлях до іконок (відносно chromium/src/)
+deeos_icon_dir = "//deeos/resources/icons"
+
+# Google Services не використовуються
+deeos_google_api_key             = ""
+deeos_google_default_client_id   = ""
+deeos_google_default_client_secret = ""
+
+# Канали релізу
+deeos_channel = "dev"  # dev | beta | stable

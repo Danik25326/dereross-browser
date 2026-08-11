@@ -1,0 +1,27 @@
+# Chromium build output — ніколи не комітити
+out/
+chromium/
+
+# depot_tools
+.gclient
+.gclient_entries
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Бекапи від brand.sh
+*.deeos-backup
+
+# Python
+__pycache__/
+*.pyc
+
+# Тимчасові
+*.tmp
+*.log
